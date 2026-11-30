@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="730" viewBox="0 0 960 730" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="ar24" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#d1242f"/>
+    </marker>
+    <marker id="ar5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0969da"/>
+    </marker>
+    <marker id="arda" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1a7f37"/>
+    </marker>
+    <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#57606a"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="730" fill="#ffffff"/>
+
+  <!-- 230 V mains -->
+  <text x="632" y="84" text-anchor="end" font-size="13" fill="#1f2328">230 В AC</text>
+  <line x1="640" y1="90" x2="756" y2="90" stroke="#57606a" stroke-width="1.5" marker-end="url(#arw)"/>
+
+  <!-- PSU -->
+  <rect x="760" y="60" width="180" height="60" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="850" y="84" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1f2328">Блок питания 24 В</text>
+  <text x="850" y="104" text-anchor="middle" font-size="11.5" fill="#57606a">100 Вт (CL-100W-24V)</text>
+
+  <!-- 24 V injection between steps 8 and 9 -->
+  <polyline points="930,120 930,347 906,347" fill="none" stroke="#d1242f" stroke-width="2.5" marker-end="url(#ar24)"/>
+  <text x="922" y="185" text-anchor="end" font-size="13" font-weight="600" fill="#d1242f">24 В DC</text>
+  <text x="922" y="205" text-anchor="end" font-size="11.5" fill="#d1242f">врезка между</text>
+  <text x="922" y="221" text-anchor="end" font-size="11.5" fill="#d1242f">8-й и 9-й ступенями</text>
+
+  <!-- strip caption -->
+  <text x="110" y="240" font-size="12.5" fill="#57606a">Лента WS2811 — 15 ступеней × 4 адресных пикселя, змейкой от ступени к ступени</text>
+
+  <!-- row 1: steps 1..8 -->
+  <rect x="110" y="250" width="70" height="64" fill="#ffffff" stroke="#8c959f"/>
+  <rect x="206" y="250" width="70" height="64" fill="#ffffff" stroke="#8c959f"/>
+  <rect x="302" y="250" width="70" height="64" fill="#ffffff" stroke="#8c959f"/>
+  <rect x="398" y="250" width="70" height="64" fill="#ffffff" stroke="#8c959f"/>
+  <rect x="494" y="250" width="70" height="64" fill="#ffffff" stroke="#8c959f"/>
+  <rect x="590" y="250" width="70" height="64" fill="#ffffff" stroke="#8c959f"/>
+  <rect x="686" y="250" width="70" height="64" fill="#ffffff" stroke="#8c959f"/>
+  <rect x="782" y="250" width="70" height="64" fill="#ffffff" stroke="#8c959f"/>
+  <text x="145" y="286" text-anchor="middle" font-size="13" fill="#57606a">1</text>
+  <text x="241" y="286" text-anchor="middle" font-size="13" fill="#57606a">2</text>
+  <text x="337" y="286" text-anchor="middle" font-size="13" fill="#57606a">3</text>
+  <text x="433" y="286" text-anchor="middle" font-size="13" fill="#57606a">4</text>
+  <text x="529" y="286" text-anchor="middle" font-size="13" fill="#57606a">5</text>
+  <text x="625" y="286" text-anchor="middle" font-size="13" fill="#57606a">6</text>
+  <text x="721" y="286" text-anchor="middle" font-size="13" fill="#57606a">7</text>
+  <text x="817" y="286" text-anchor="middle" font-size="13" fill="#57606a">8</text>
+  <line x1="180" y1="270" x2="206" y2="270" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="180" y1="282" x2="206" y2="282" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="180" y1="294" x2="206" y2="294" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="276" y1="270" x2="302" y2="270" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="276" y1="282" x2="302" y2="282" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="276" y1="294" x2="302" y2="294" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="372" y1="270" x2="398" y2="270" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="372" y1="282" x2="398" y2="282" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="372" y1="294" x2="398" y2="294" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="468" y1="270" x2="494" y2="270" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="468" y1="282" x2="494" y2="282" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="468" y1="294" x2="494" y2="294" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="564" y1="270" x2="590" y2="270" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="564" y1="282" x2="590" y2="282" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="564" y1="294" x2="590" y2="294" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="660" y1="270" x2="686" y2="270" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="660" y1="282" x2="686" y2="282" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="660" y1="294" x2="686" y2="294" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="756" y1="270" x2="782" y2="270" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="756" y1="282" x2="782" y2="282" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="756" y1="294" x2="782" y2="294" stroke="#8c959f" stroke-width="1.5"/>
+  <text x="480" y="338" text-anchor="middle" font-size="11.5" fill="#57606a">соединители между сегментами</text>
+
+  <!-- turn: step 8 -> step 9 -->
+  <polyline points="852,272 886,272 886,402 852,402" fill="none" stroke="#8c959f" stroke-width="1.5"/>
+  <polyline points="852,282 894,282 894,412 852,412" fill="none" stroke="#8c959f" stroke-width="1.5"/>
+  <polyline points="852,292 902,292 902,422 852,422" fill="none" stroke="#8c959f" stroke-width="1.5"/>
+
+  <!-- row 2: steps 9..15 (right to left) -->
+  <rect x="782" y="380" width="70" height="64" fill="#ffffff" stroke="#8c959f"/>
+  <rect x="686" y="380" width="70" height="64" fill="#ffffff" stroke="#8c959f"/>
+  <rect x="590" y="380" width="70" height="64" fill="#ffffff" stroke="#8c959f"/>
+  <rect x="494" y="380" width="70" height="64" fill="#ffffff" stroke="#8c959f"/>
+  <rect x="398" y="380" width="70" height="64" fill="#ffffff" stroke="#8c959f"/>
+  <rect x="302" y="380" width="70" height="64" fill="#ffffff" stroke="#8c959f"/>
+  <rect x="206" y="380" width="70" height="64" fill="#ffffff" stroke="#8c959f"/>
+  <text x="817" y="416" text-anchor="middle" font-size="13" fill="#57606a">9</text>
+  <text x="721" y="416" text-anchor="middle" font-size="13" fill="#57606a">10</text>
+  <text x="625" y="416" text-anchor="middle" font-size="13" fill="#57606a">11</text>
+  <text x="529" y="416" text-anchor="middle" font-size="13" fill="#57606a">12</text>
+  <text x="433" y="416" text-anchor="middle" font-size="13" fill="#57606a">13</text>
+  <text x="337" y="416" text-anchor="middle" font-size="13" fill="#57606a">14</text>
+  <text x="241" y="416" text-anchor="middle" font-size="13" fill="#57606a">15</text>
+  <line x1="756" y1="400" x2="782" y2="400" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="756" y1="412" x2="782" y2="412" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="756" y1="424" x2="782" y2="424" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="660" y1="400" x2="686" y2="400" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="660" y1="412" x2="686" y2="412" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="660" y1="424" x2="686" y2="424" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="564" y1="400" x2="590" y2="400" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="564" y1="412" x2="590" y2="412" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="564" y1="424" x2="590" y2="424" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="468" y1="400" x2="494" y2="400" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="468" y1="412" x2="494" y2="412" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="468" y1="424" x2="494" y2="424" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="372" y1="400" x2="398" y2="400" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="372" y1="412" x2="398" y2="412" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="372" y1="424" x2="398" y2="424" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="276" y1="400" x2="302" y2="400" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="276" y1="412" x2="302" y2="412" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="276" y1="424" x2="302" y2="424" stroke="#8c959f" stroke-width="1.5"/>
+
+  <!-- bottom controller: 24 V tap from edge of segment 1 -->
+  <polyline points="110,296 70,296 70,441" fill="none" stroke="#d1242f" stroke-width="2.5" marker-end="url(#ar24)"/>
+  <text x="78" y="370" font-size="12" fill="#d1242f">24 В</text>
+  <rect x="18" y="444" width="104" height="34" rx="8" fill="#ddf4ff" stroke="#54aeff"/>
+  <text x="27" y="466" font-size="11.5" font-weight="600" fill="#0969da">DC-DC 24</text>
+  <line x1="83" y1="462" x2="89" y2="462" stroke="#0969da" stroke-width="1.6"/>
+  <path d="M89,458.6 L94.5,462 L89,465.4 z" fill="#0969da"/>
+  <text x="97" y="466" font-size="11.5" font-weight="600" fill="#0969da">5 В</text>
+  <line x1="70" y1="478" x2="70" y2="501" stroke="#0969da" stroke-width="2.5" marker-end="url(#ar5)"/>
+
+  <!-- top controller: 24 V tap from edge of segment 15 -->
+  <polyline points="241,444 241,470 785,470 785,501" fill="none" stroke="#d1242f" stroke-width="2.5" marker-end="url(#ar24)"/>
+  <text x="249" y="464" font-size="12" fill="#d1242f">24 В</text>
+  <rect x="733" y="504" width="104" height="34" rx="8" fill="#ddf4ff" stroke="#54aeff"/>
+  <text x="741" y="526" font-size="11.5" font-weight="600" fill="#0969da">DC-DC 24</text>
+  <line x1="797" y1="522" x2="803" y2="522" stroke="#0969da" stroke-width="1.6"/>
+  <path d="M803,518.6 L808.5,522 L803,525.4 z" fill="#0969da"/>
+  <text x="811" y="526" font-size="11.5" font-weight="600" fill="#0969da">5 В</text>
+  <line x1="785" y1="538" x2="785" y2="557" stroke="#0969da" stroke-width="2.5" marker-end="url(#ar5)"/>
+
+  <!-- controllers -->
+  <rect x="30" y="504" width="250" height="90" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="155" y="528" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1f2328">Основной контроллер (низ)</text>
+  <text x="155" y="550" text-anchor="middle" font-size="12" fill="#57606a">ESP32 · PIR (GPIO 26)</text>
+  <text x="155" y="570" text-anchor="middle" font-size="12" fill="#57606a">веб-интерфейс · OTA</text>
+
+  <rect x="660" y="560" width="250" height="90" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="785" y="584" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1f2328">Верхний контроллер (триггер)</text>
+  <text x="785" y="606" text-anchor="middle" font-size="12" fill="#57606a">запускает волну вниз</text>
+  <text x="785" y="626" text-anchor="middle" font-size="12" fill="#57606a">вызывает /top_sensor</text>
+
+  <!-- strip data into segment 1 -->
+  <polyline points="170,504 170,352 145,352 145,314" fill="none" stroke="#1a7f37" stroke-width="2.5" marker-end="url(#arda)"/>
+  <text x="178" y="342" font-size="12" fill="#1a7f37">данные ленты (GPIO 2)</text>
+
+  <!-- WiFi link -->
+  <line x1="660" y1="575" x2="284" y2="575" stroke="#57606a" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#arw)"/>
+  <text x="472" y="565" text-anchor="middle" font-size="12" fill="#57606a">WiFi · HTTP /top_sensor</text>
+
+  <!-- legend -->
+  <line x1="40" y1="706" x2="75" y2="706" stroke="#d1242f" stroke-width="2.5"/>
+  <text x="82" y="710" font-size="12" fill="#57606a">24 В (питание ленты)</text>
+  <line x1="240" y1="706" x2="275" y2="706" stroke="#0969da" stroke-width="2.5"/>
+  <text x="282" y="710" font-size="12" fill="#57606a">5 В (после DC-DC)</text>
+  <line x1="420" y1="706" x2="455" y2="706" stroke="#1a7f37" stroke-width="2.5"/>
+  <text x="462" y="710" font-size="12" fill="#57606a">данные ленты (GPIO 2)</text>
+  <line x1="630" y1="706" x2="665" y2="706" stroke="#57606a" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="672" y="710" font-size="12" fill="#57606a">WiFi</text>
+  <line x1="740" y1="706" x2="775" y2="706" stroke="#8c959f" stroke-width="1.5"/>
+  <text x="782" y="710" font-size="12" fill="#57606a">3-жильный кабель, ~1 м</text>
+</svg>
