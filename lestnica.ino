@@ -17,7 +17,7 @@ Adafruit_AHTX0 aht;
 #define STEP_COUNT 15
 #define NUM_LEDS LED_STEP_LENGTH * STEP_COUNT // 60 pixels -> 180 physical LEDs (3 per WS2811 chip, 126 LEDs/m strip)
 // #define NUM_LEDS 4
-#define DEFAULT_TIME_TO_SHINE 30000
+#define DEFAULT_TIME_TO_SHINE 25000
 #define STEP_INTERVAL_MS 100
 #define HTTP_CLIENT_TIMEOUT_MS 2000
 #define CLIMATE_UPDATE_INTERVAL_MS 1000
@@ -530,9 +530,16 @@ void handleWebClient()
   }
   else if (path == "/top_sensor")
   {
-    logln("top sensor");
-    clearAll();
-    triggerAnimation(false);
+    if (isAnimationOn || isFadeOffActive || lightsOn)
+    {
+      logln("top sensor ignored, lights on");
+    }
+    else
+    {
+      logln("top sensor");
+      clearAll();
+      triggerAnimation(false);
+    }
     sendRedirect(client);
   }
   else
